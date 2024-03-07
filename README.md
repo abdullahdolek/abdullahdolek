@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @abdullah4142
-- 👀 I’m interested in IT and Syber Security
+- 👀 I’m interested in IT and Cyber Security
 - 🌱 I’m currently working IT Specialist
 - 💞️ I’m looking to collaborate on Syber Security
 - 📫 Hello GitHub :)
