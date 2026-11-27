@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @abdullah4142
+- 👋 Hi, I’m @abdullahdolek
 - 👀 I’m interested in IT and Cyber Security
 - 🌱 I’m currently working IT Specialist
 - 💞️ I’m looking to collaborate on Syber Security
